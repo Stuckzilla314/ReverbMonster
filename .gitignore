@@ -1,0 +1,26 @@
+# Build directories
+build/
+Build/
+Builds/
+cmake-build-*/
+
+# IDE files
+.vs/
+.vscode/
+*.suo
+*.user
+*.xcuserstate
+xcuserdata/
+
+# Compiled files
+*.o
+*.obj
+*.vst3
+*.component
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# JUCE generated
+JuceLibraryCode/
